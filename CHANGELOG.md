@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.1 · 2026-12-20
+
+- Switched from Heavy Armor to New Steel after movement testing. New Steel provides 45 head and 45 chest armor.
+- Added the laptop to slot 10 (0) for drone scouting. Slots 1–9 are unchanged.
+- Corrected the utility weights using in-game readings. Slots 5–10 total 12.5 lbs.
+
 ## v1.0 · 2026-12-20
 
 First documented [all-purpose loadout](README.md) for Town.

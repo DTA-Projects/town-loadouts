@@ -1,20 +1,22 @@
 # Town loadouts
 
-Personal presets and playtest notes for [Town on Roblox](https://www.roblox.com/games/4991214437/town). The first build uses Heavy Armor and three compact weapons. Each gun has a flash hider to keep muzzle flash from giving away your position.
+Personal presets and playtest notes for [Town on Roblox](https://www.roblox.com/games/4991214437/town). This build pairs New Steel armor with three compact weapons. Each gun has a flash hider to keep muzzle flash from giving away your position.
 
-## All-purpose · v1.0
+## All-purpose · v1.1
 
 **Requires Extra Weapons** for the UNICA 6 and Riot Shield. This setup assumes access to all gamepasses.
 
 Paste each command separately in chat. The first sets your spawn equipment and the second sets your armor. To try one weapon without changing the saved setup, use its `!s` command below.
 
 ```text
-!sts g36c+flashh+fold+coy mp5k+flashh+fold+ref+ex unica+flashh+jg riot ban med wrench def nv
+!sts g36c+flashh+fold+coy mp5k+flashh+fold+ref+ex unica+flashh+jg riot ban med wrench def nv laptop
 ```
 
 ```text
-!sta heavy
+!sta new
 ```
+
+**New Steel** provides 45 head and 45 chest armor. To try the changes without saving, enter `!sa new` and `!s laptop` separately.
 
 ### Hotbar
 
@@ -29,6 +31,9 @@ Paste each command separately in chat. The first sets your spawn equipment and t
 | 7 | Wrench | Restore damaged or broken armor |
 | 8 | Defibrillator | Revive a teammate |
 | 9 | NVG | Night vision |
+| 10 (0) | [Laptop](https://roblox-town.fandom.com/wiki/Laptop_(Drones)) | Scout with a drone |
+
+**Utility weight** totals 12.5 lbs for slots 5–10. The first five utilities weigh 1.5 lbs each and the laptop weighs 5 lbs. This subtotal excludes weapons, the shield and armor.
 
 ### Individual weapon commands
 
