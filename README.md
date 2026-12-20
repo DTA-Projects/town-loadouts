@@ -2,7 +2,7 @@
 
 Personal presets and playtest notes for [Town on Roblox](https://www.roblox.com/games/4991214437/town). This build pairs New Steel armor with three compact weapons. Each gun has a flash hider to keep muzzle flash from giving away your position.
 
-## All-purpose · v1.1
+## All-purpose · v1.1.1
 
 **Requires Extra Weapons** for the UNICA 6 and Riot Shield. This setup assumes access to all gamepasses.
 
@@ -30,10 +30,11 @@ Paste each command separately in chat. The first sets your spawn equipment and t
 | 6 | Medkit | Repair crippled limbs |
 | 7 | Wrench | Restore damaged or broken armor |
 | 8 | Defibrillator | Revive a teammate |
-| 9 | NVG | Night vision |
-| 10 (0) | [Laptop](https://roblox-town.fandom.com/wiki/Laptop_(Drones)) | Scout with a drone |
+| 9 | [Laptop](https://roblox-town.fandom.com/wiki/Laptop_(Drones)) | Scout with a drone |
 
-**Utility weight** totals 12.5 lbs for slots 5–10. The first five utilities weigh 1.5 lbs each and the laptop weighs 5 lbs. This subtotal excludes weapons, the shield and armor.
+**NVG:** Available in the in-game inventory; does not occupy a hotbar slot. Slot 0 remains free.
+
+**Utility weight** totals 12.5 lbs, including NVG. Bandage, medkit, wrench, defibrillator and NVG weigh 1.5 lbs each; the laptop weighs 5 lbs. This subtotal excludes weapons, the shield and armor.
 
 ### Individual weapon commands
 
