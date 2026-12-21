@@ -57,3 +57,9 @@ Paste each command separately in chat. The first sets your spawn equipment and t
 ```
 
 The weapon setups were selected in playtests. The combined spawn command and hotbar order still need a fresh respawn check. See [testing notes](weapon-testing.md) for the choices behind this build and [version history](CHANGELOG.md) for changes.
+
+## License
+
+Original documentation, including this README, guides and diagrams, is licensed under [CC BY-SA 4.0](LICENSE). Credit [DTA-Projects](https://github.com/DTA-Projects/town-loadouts), link to the license, indicate changes and share adaptations under the same or a compatible license.
+
+These terms do not cover third-party game content, artwork or trademarks.
