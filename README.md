@@ -1,10 +1,12 @@
 # Town loadouts
 
-Personal presets and playtest notes for [Town on Roblox](https://www.roblox.com/games/4991214437/town). This build pairs New Steel armor with three compact weapons. Each gun has a flash hider to keep muzzle flash from giving away your position.
+I use this [Town](https://www.roblox.com/games/4991214437/town) loadout when I want to keep moving in armor. I settled on New Steel after trying heavier sets. All three weapons have flash hiders to keep muzzle flash down.
 
 ## All-purpose · v1.1.1
 
 **Requires Extra Weapons** for the UNICA 6 and Riot Shield. This setup assumes access to all gamepasses.
+
+The combined spawn command and slot order still need a fresh respawn check.
 
 Paste each command separately in chat. The first sets your spawn equipment and the second sets your armor. To try one weapon without changing the saved setup, use its `!s` command below.
 
@@ -56,7 +58,7 @@ Paste each command separately in chat. The first sets your spawn equipment and t
 !s unica+flashh+jg
 ```
 
-The weapon setups were selected in playtests. The combined spawn command and hotbar order still need a fresh respawn check. See [testing notes](weapon-testing.md) for the choices behind this build and [version history](CHANGELOG.md) for changes.
+See [testing notes](weapon-testing.md) for the choices behind this build and [version history](CHANGELOG.md) for changes.
 
 ## License
 
