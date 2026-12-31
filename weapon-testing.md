@@ -2,6 +2,8 @@
 
 [Back to the loadout](README.md)
 
+These notes preserve observed in-game results for v1.1.1. The sources below are community references, not independent confirmation of the current game's behavior. A fresh combined-preset respawn test is still pending.
+
 ## In-game observations
 
 | Test | Result and decision |
