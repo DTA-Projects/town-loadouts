@@ -4,9 +4,13 @@ I use this [Town](https://www.roblox.com/games/4991214437/town) loadout when I w
 
 ## All-purpose · v1.1.1
 
-**Requires Extra Weapons** for the UNICA 6 and Riot Shield. This setup assumes access to all gamepasses.
+### Before you start
 
-The combined spawn command and slot order still need a fresh respawn check.
+**Required for this preset:** Extra Weapons for the listed restricted items. The original setup assumes access to all gamepasses; other gamepass requirements have not been independently checked.
+
+**Verification status:** v1.1.1 documents the author's in-game observations. The combined saved spawn commands and final slot order still need a fresh respawn check.
+
+### Apply the preset
 
 Paste each command separately in chat. The first sets your spawn equipment and the second sets your armor. To try one weapon without changing the saved setup, use its `!s` command below.
 
@@ -37,6 +41,14 @@ Paste each command separately in chat. The first sets your spawn equipment and t
 **NVG:** Available in the in-game inventory; does not occupy a hotbar slot. Slot 0 remains free.
 
 **Utility weight** totals 12.5 lbs, including NVG. Bandage, medkit, wrench, defibrillator and NVG weigh 1.5 lbs each; the laptop weighs 5 lbs. This subtotal excludes weapons, the shield and armor.
+
+### Verify the preset
+
+- Respawn in game and compare the inventory, armor, attachments and hotbar with the list above.
+- Check the NVG is in the inventory and slot 0 remains free.
+- If an item is unavailable or the hotbar differs, check gamepass access and whether the game has updated. Record the difference instead of assuming the preset still works unchanged.
+
+See the [full retest checklist](weapon-testing.md#retest-after-a-balance-update).
 
 ### Individual weapon commands
 
